@@ -4,3 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+
+[profile.release]
+opt-level = 3        # Optimisation maximale
+lto = true          # Link-time optimization
+codegen-units = 1   # Meilleure optimisation
